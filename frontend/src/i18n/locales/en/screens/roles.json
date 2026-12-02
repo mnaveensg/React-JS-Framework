@@ -1,0 +1,14 @@
+{
+  "title": "Roles",
+  "subtitle": "Define what groups of people are allowed to do.",
+  "create": "New role",
+  "createTitle": "Create role",
+  "editTitle": "Edit role",
+  "deleteTitle": "Delete role",
+  "deleteMessage": "Delete the role {{name}}? Its mappings and screen access are removed.",
+  "created": "Role created",
+  "updated": "Role updated",
+  "deleted": "Role deleted",
+  "searchPlaceholder": "Search roles",
+  "systemLocked": "System roles cannot be renamed, deactivated or deleted."
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Access overview",
+  "subtitle": "Users, roles, departments and their mappings in one place.",
+  "tabs": {
+    "users": "Users",
+    "roles": "Roles",
+    "departments": "Departments",
+    "mappings": "Role mapping"
+  }
+}

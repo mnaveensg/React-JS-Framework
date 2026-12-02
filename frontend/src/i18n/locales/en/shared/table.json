@@ -1,0 +1,14 @@
+{
+  "empty": "Nothing here yet",
+  "emptyHint": "Try changing the search or filters.",
+  "loadError": "Could not load data.",
+  "loadingMore": "Loading more…",
+  "total": "{{count}} total",
+  "loaded": "{{loaded}} of {{total}} loaded",
+  "sortAscending": "sort ascending",
+  "sortDescending": "sort descending",
+  "columns": "Columns",
+  "showAllColumns": "Show all columns",
+  "exportCsv": "Export CSV",
+  "export": "Exports the {{count}} loaded rows in the current order and columns"
+}

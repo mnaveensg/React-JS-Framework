@@ -1,0 +1,36 @@
+{
+  "badge": "Secure by design",
+  "title": "Control who can see and change",
+  "titleHighlight": "everything in your organisation",
+  "subtitle": "Manage users, roles and departments, decide which screens each role can read or write, and keep a full trail of who changed what and when.",
+  "ctaPrimary": "Sign in",
+  "ctaSecondary": "Go to dashboard",
+  "featuresTitle": "Everything you need to govern access",
+  "features": {
+    "roles": {
+      "title": "Roles & departments",
+      "text": "Model your organisation and map which roles belong to which departments."
+    },
+    "access": {
+      "title": "Screen-level access",
+      "text": "Grant read or write per screen and per role. Changes apply immediately."
+    },
+    "audit": {
+      "title": "Complete audit trail",
+      "text": "Every create, edit and delete records who did it and when."
+    },
+    "security": {
+      "title": "Secure sessions",
+      "text": "Short-lived access tokens, rotating refresh tokens and server-side revocation."
+    },
+    "scale": {
+      "title": "Built for scale",
+      "text": "Cursor pagination and virtualised tables stay fast with millions of records."
+    },
+    "i18n": {
+      "title": "Light, dark & multilingual",
+      "text": "A responsive interface with theme and language switching."
+    }
+  },
+  "footer": "All rights reserved."
+}

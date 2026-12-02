@@ -1,0 +1,22 @@
+{
+  "title": "Users",
+  "subtitle": "Create and manage people who can sign in.",
+  "create": "New user",
+  "createTitle": "Create user",
+  "editTitle": "Edit user",
+  "deleteTitle": "Delete user",
+  "deleteMessage": "Delete {{name}}? They will be signed out and can no longer sign in.",
+  "created": "User created",
+  "updated": "User updated",
+  "deleted": "User deleted",
+  "searchPlaceholder": "Search username, name or email",
+  "allDepartments": "All departments",
+  "allRoles": "All roles",
+  "roleDepartmentHint": "Only roles mapped to the selected department are listed.",
+  "mfaEnrolled": "Enrolled",
+  "mfaNotEnrolled": "Not enrolled",
+  "resetMfa": "Reset MFA",
+  "resetMfaConfirm": "Reset MFA",
+  "resetMfaMessage": "Reset MFA for {{name}}? They will be signed out and must link their Google account again at the next sign-in.",
+  "mfaResetDone": "MFA reset for {{name}}"
+}

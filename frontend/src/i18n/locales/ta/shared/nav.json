@@ -1,0 +1,18 @@
+{
+  "dashboard": "முகப்புப் பலகை",
+  "overview": "அணுகல் மேலோட்டம்",
+  "users": "பயனர்கள்",
+  "roles": "பாத்திரங்கள்",
+  "departments": "துறைகள்",
+  "roleDepartments": "பாத்திர இணைப்பு",
+  "screenAccess": "திரை அணுகல்",
+  "auditLogs": "தணிக்கைப் பதிவுகள்",
+  "groupMain": "பொது",
+  "groupAdmin": "நிர்வாகம்",
+  "openMenu": "பட்டியைத் திற",
+  "closeMenu": "பட்டியை மூடு",
+  "collapse": "பக்கப்பட்டியைச் சுருக்கு",
+  "expand": "பக்கப்பட்டியை விரி",
+  "skipToContent": "உள்ளடக்கத்திற்குச் செல்",
+  "breadcrumbs": "பாதை"
+}

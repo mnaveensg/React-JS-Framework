@@ -1,0 +1,16 @@
+{
+  "title": "Screen access",
+  "subtitle": "Decide which screens each role can read or write.",
+  "selectRole": "Choose a role",
+  "noRole": "Select a role to review and change its screen access.",
+  "screen": "Screen",
+  "read": "Read",
+  "write": "Write",
+  "readAll": "Read all",
+  "writeAll": "Write all",
+  "save": "Save access",
+  "saved": "Screen access saved",
+  "systemLocked": "This is a system role. Its access cannot be changed so administrators are never locked out.",
+  "unsaved": "You have unsaved changes.",
+  "writeImpliesRead": "Write access includes read access."
+}

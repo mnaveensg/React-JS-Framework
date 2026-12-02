@@ -1,0 +1,15 @@
+{
+  "greeting": "Hello, {{name}}",
+  "subtitle": "Here is a snapshot of your access control setup.",
+  "stats": {
+    "users": "Users",
+    "activeUsers": "Active users",
+    "roles": "Roles",
+    "departments": "Departments",
+    "mappings": "Role mappings"
+  },
+  "quickLinks": "Jump to",
+  "accessHint": "Signed in as {{role}} in {{department}}.",
+  "read": "Read",
+  "write": "Read & write"
+}

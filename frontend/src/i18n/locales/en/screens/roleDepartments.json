@@ -1,0 +1,11 @@
+{
+  "title": "Role mapping",
+  "subtitle": "Choose which roles can be used in which departments.",
+  "create": "New mapping",
+  "createTitle": "Map role to department",
+  "deleteTitle": "Remove mapping",
+  "deleteMessage": "Remove {{role}} from {{department}}?",
+  "created": "Mapping created",
+  "deleted": "Mapping removed",
+  "searchPlaceholder": "Search role or department"
+}

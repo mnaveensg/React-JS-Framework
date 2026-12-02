@@ -1,0 +1,47 @@
+{
+  "name": "access-control-backend-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Access control API (Node.js, Express, MSSQL, Redis) - plain JavaScript, CommonJS",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "migrate": "node src/scripts/migrate.js",
+    "seed": "node src/scripts/seed.js",
+    "redis:start": "node scripts/redis-control.js start",
+    "redis:stop": "node scripts/redis-control.js stop",
+    "redis:status": "node scripts/redis-control.js status"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "cookie-parser": "1.4.7",
+    "cors": "2.8.6",
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.5",
+    "google-auth-library": "11.3.4",
+    "helmet": "8.3.0",
+    "ioredis": "6.1.0",
+    "jsonwebtoken": "9.0.3",
+    "mssql": "12.8.3",
+    "winston": "3.19.0",
+    "winston-daily-rotate-file": "5.0.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
+    "globals": "17.14.0",
+    "prettier": "3.10.1",
+    "vitest": "5.1.2"
+  }
+}

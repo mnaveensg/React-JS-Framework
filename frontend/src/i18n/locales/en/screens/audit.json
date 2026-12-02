@@ -1,0 +1,33 @@
+{
+  "title": "Audit logs",
+  "subtitle": "Who created, changed or deleted what, and when.",
+  "time": "When",
+  "performedBy": "Who",
+  "action": "Action",
+  "entity": "Record",
+  "ip": "IP address",
+  "requestId": "Request id",
+  "viewChanges": "View changes",
+  "changesTitle": "Change details",
+  "before": "Before",
+  "after": "After",
+  "noChanges": "No data was recorded for this event.",
+  "allEntities": "All records",
+  "allActions": "All actions",
+  "performedByPlaceholder": "Filter by username",
+  "entities": {
+    "USER": "User",
+    "ROLE": "Role",
+    "DEPARTMENT": "Department",
+    "ROLE_DEPARTMENT": "Role mapping",
+    "SCREEN_ACCESS": "Screen access",
+    "SESSION": "Session"
+  },
+  "actions": {
+    "CREATE": "Created",
+    "UPDATE": "Updated",
+    "DELETE": "Deleted",
+    "LOGIN": "Signed in",
+    "LOGOUT": "Signed out"
+  }
+}

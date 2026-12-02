@@ -1,0 +1,24 @@
+{
+  "title": "Notifications",
+  "empty": "You are all caught up.",
+  "markAllRead": "Mark all as read",
+  "unread": "{{count}} unread notifications",
+  "open": "Open notifications",
+  "loadError": "Could not load notifications.",
+  "welcome": {
+    "title": "Welcome",
+    "message": "Your account was created by {{by}}."
+  },
+  "userUpdated": {
+    "title": "Account updated",
+    "message": "{{by}} updated your account details."
+  },
+  "accessChanged": {
+    "title": "Access changed",
+    "message": "{{by}} changed the screens your role can access."
+  },
+  "mfaReset": {
+    "title": "MFA was reset",
+    "message": "An administrator reset your second sign-in step. Link your Google account again at your next sign-in."
+  }
+}

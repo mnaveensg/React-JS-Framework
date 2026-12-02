@@ -1,0 +1,13 @@
+{
+  "title": "Departments",
+  "subtitle": "Organise users into departments.",
+  "create": "New department",
+  "createTitle": "Create department",
+  "editTitle": "Edit department",
+  "deleteTitle": "Delete department",
+  "deleteMessage": "Delete the department {{name}}? Its role mappings are removed.",
+  "created": "Department created",
+  "updated": "Department updated",
+  "deleted": "Department deleted",
+  "searchPlaceholder": "Search departments"
+}

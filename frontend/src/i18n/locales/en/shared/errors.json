@@ -1,0 +1,22 @@
+{
+  "generic": "Something went wrong. Please try again.",
+  "requestId": "Reference: {{id}}",
+  "NETWORK_ERROR": "Cannot reach the server. Check your connection.",
+  "INVALID_CREDENTIALS": "Invalid username or password.",
+  "ACCOUNT_LOCKED": "Too many failed attempts. Please wait a few minutes and try again.",
+  "ACCOUNT_DISABLED": "This account is disabled. Contact an administrator.",
+  "DUPLICATE": "That value already exists.",
+  "IN_USE": "This item is still in use and cannot be removed.",
+  "PROTECTED_RESOURCE": "This item is protected and cannot be changed.",
+  "ROLE_NOT_MAPPED_TO_DEPARTMENT": "The selected role is not mapped to the selected department.",
+  "ACCESS_DENIED": "You do not have permission to do that.",
+  "NOT_FOUND": "The item no longer exists.",
+  "TOO_MANY_REQUESTS": "Too many requests. Please slow down.",
+  "SERVICE_UNAVAILABLE": "The service is temporarily unavailable. Try again shortly.",
+  "DATABASE_DISABLED": "The database is switched off in this environment, so sign-in and data screens are not available. Set DB_ENABLED=true on the server.",
+  "REFRESH_TOKEN_REUSED": "Your session was ended for security reasons. Please sign in again.",
+  "SESSION_EXPIRED": "Your session has expired. Please sign in again.",
+  "VALIDATION_ERROR": "Please correct the highlighted fields.",
+  "MFA_INVALID": "The second step could not be verified. Check the Google account or recovery code and try again.",
+  "MFA_CHALLENGE_INVALID": "Your sign-in took too long. Please enter your password again."
+}

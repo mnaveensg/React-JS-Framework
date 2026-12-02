@@ -1,0 +1,18 @@
+{
+  "dashboard": "Dashboard",
+  "overview": "Access overview",
+  "users": "Users",
+  "roles": "Roles",
+  "departments": "Departments",
+  "roleDepartments": "Role mapping",
+  "screenAccess": "Screen access",
+  "auditLogs": "Audit logs",
+  "groupMain": "General",
+  "groupAdmin": "Administration",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "collapse": "Collapse sidebar",
+  "expand": "Expand sidebar",
+  "skipToContent": "Skip to content",
+  "breadcrumbs": "Breadcrumb"
+}

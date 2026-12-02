@@ -1,0 +1,8 @@
+{
+  "required": "This field is required",
+  "min": "Must be at least {{count}} characters",
+  "max": "Must be at most {{count}} characters",
+  "email": "Enter a valid email address",
+  "usernamePattern": "Only letters, digits, dot, underscore and hyphen",
+  "passwordRules": "Use at least 10 characters with upper case, lower case and a digit"
+}
