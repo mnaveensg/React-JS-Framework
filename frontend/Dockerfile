@@ -1,6 +1,6 @@
 # Build from the repository root:
 #   docker build -f frontend/Dockerfile -t access-control-web .
-FROM node:22-alpine AS build
+FROM node:25-alpine AS build
 WORKDIR /app
 COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci
