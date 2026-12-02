@@ -10,7 +10,7 @@ ARG VITE_API_BASE_URL=/api/v1
 ENV VITE_API_BASE_URL=$VITE_API_BASE_URL
 RUN npm run build
 
-FROM nginxinc/nginx-unprivileged:1.27-alpine
+FROM nginxinc/nginx-unprivileged:1.31-alpine
 # The official image renders /etc/nginx/templates/*.template with the container's environment on start.
 ENV API_UPSTREAM=backend:4000
 COPY frontend/nginx.conf.template /etc/nginx/templates/default.conf.template
